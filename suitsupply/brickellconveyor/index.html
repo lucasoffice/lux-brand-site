@@ -62,8 +62,7 @@ li.done{color:#9096a0}li.done:before{background:#b4b9c2;border-color:#b4b9c2}li.
 .tmwrap{display:flex;gap:1.6rem;align-items:flex-start;flex-wrap:wrap}
 .tm{position:relative;width:min(100%,38rem);aspect-ratio:1/1;background:#fff;border-radius:.5rem;overflow:hidden;flex:0 0 auto}
 .tile{position:absolute;border:0;outline:3px solid #fff;outline-offset:-1.5px;padding:.6rem;text-align:left;cursor:pointer;font:inherit;font-weight:700;display:flex;align-items:flex-start;line-height:1.15;overflow:hidden}
-.tile.numin{background:#2E9E5B;color:#fff}
-.tile.numwait{background:#E8892B;color:#14161a}
+.tile.neutral{background:#3d4450;color:#fff}
 .tile:hover,.tile:focus-visible{filter:brightness(1.1);outline-color:var(--ink)}
 .side{flex:1;min-width:min(100%,16rem)}
 .legend{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:1rem;font-weight:600;font-size:.85rem}
@@ -178,10 +177,6 @@ function squarify(items,W){
 function scopeSec(sc,main){
   sc=arr(sc);if(!sc.length)return;
   const [c]=card('sec-scope','Scope map');
-  const key=el('div','legend');
-  for(const [cl,label] of [['#2E9E5B','Numbers in'],['#E8892B','Awaiting numbers']]){
-    const s=document.createElement('span');const i=document.createElement('i');i.style.background=cl;s.append(i,label);key.appendChild(s);
-  }
   const wrap=el('div','tmwrap'),tm=el('div','tm');
   const side=el('div','side');
   const panel=el('div','panel hidden');panel.id='panel';
@@ -190,7 +185,7 @@ function scopeSec(sc,main){
   const items=sc.map(s=>({it:s,v:typeof s.weight==='number'&&s.weight>0?s.weight:(s.weight==='major'?4:1)}));
   for(const r of squarify(items,100)){
     const s=r.it;const b=document.createElement('button');b.type='button';
-    b.className='tile '+(s.priced===true?'numin':'numwait');b.dataset.id=s.id||'';
+    b.className='tile neutral';b.dataset.id=s.id||'';
     Object.assign(b.style,{left:r.x+'%',top:r.y+'%',width:r.w+'%',height:r.h+'%',fontSize:(r.w*r.h>900?'1.25rem':'.85rem')});
     b.textContent=clean(s.name);
     b.onclick=()=>{
@@ -203,7 +198,7 @@ function scopeSec(sc,main){
     };
     tm.appendChild(b);
   }
-  wrap.append(tm,side);c.append(key,wrap);main.appendChild(c);
+  wrap.append(tm,side);c.append(wrap);main.appendChild(c);
 }
 function ganttSec(p,main){
   const ph=arr(p&&p.phases);const S=Date.parse(p&&p.start),E=Date.parse(p&&p.end);

@@ -1,182 +1,212 @@
 {
-  "asOf": "11/23 1:38 PM ET",
-  "sections": [
+ "asOf": "12/1 10:45 AM ET",
+ "sections": [
+  {
+   "title": "Design & Permitting",
+   "items": [
     {
-      "title": "Design & Permitting",
-      "items": [
-        {
-          "text": "Sprinkler design-basis engineer (RAN) approved, contracting with TH3",
-          "status": "done",
-          "note": "Approved 11/10",
-          "date": "2026-11-10"
-        },
-        {
-          "text": "Site walk with trade partners",
-          "status": "done",
-          "note": "Walked 11/16",
-          "date": "2026-11-16"
-        },
-        {
-          "text": "Water supply data for sprinkler calcs",
-          "status": "open",
-          "note": "Landlord data sent to fire engineer 11/19; Date TBD",
-          "date": ""
-        },
-        {
-          "text": "Updated floor post and ceiling support drawings (TH3)",
-          "status": "open",
-          "note": "Due this week; needed to scan the floor before drilling",
-          "date": "2026-11-27"
-        },
-        {
-          "text": "Updated landlord construction requirements (TH3)",
-          "status": "open",
-          "note": "Expected 11/23 or 11/24",
-          "date": "2026-11-24"
-        },
-        {
-          "text": "Final fire sprinkler design (RAN): best case Wed 11/25, worst case Tue 12/1",
-          "status": "open",
-          "note": "",
-          "date": "2026-12-01"
-        },
-        {
-          "text": "Final ceiling-support removal drawing (Metal Progetti)",
-          "status": "open",
-          "note": "Date not stated",
-          "date": ""
-        },
-        {
-          "text": "Steel shop drawings releasable after TH3's structural update, target 12/14-12/15; production waits on landlord approval",
-          "status": "open",
-          "note": "",
-          "date": "2026-12-15"
-        },
-        {
-          "text": "Base permit issue date: TBD",
-          "status": "open",
-          "note": "Not yet provided",
-          "date": ""
-        },
-        {
-          "text": "City review: about 2 weeks once sprinkler drawings are submitted",
-          "status": "open",
-          "note": "",
-          "date": ""
-        }
-      ]
+     "text": "Sprinkler design-basis engineer (RAN) approved, contracting with TH3",
+     "status": "done",
+     "note": "Approved 11/10",
+     "date": "2026-11-10"
     },
     {
-      "title": "Schedule",
-      "items": [
-        {
-          "text": "Pre-install ceiling mounting",
-          "status": "open",
-          "note": "Planned Mon 1/18, 3 to 4 days",
-          "date": "2027-01-18"
-        },
-        {
-          "text": "Second phase: conveyor installation (planned)",
-          "status": "open",
-          "note": "End TBD",
-          "date": "2027-01-25"
-        },
-        {
-          "text": "Go / hold decision on January dates",
-          "status": "open",
-          "note": "First week of December, after the fire design",
-          "date": "2026-12-04"
-        },
-        {
-          "text": "Postponement deadline",
-          "status": "open",
-          "note": "Any delay must be called by Mon 12/28 (three weeks before 1/18)",
-          "date": "2026-12-28"
-        },
-        {
-          "text": "Weekly coordination call",
-          "status": "open",
-          "note": "Tuesdays 10:30 AM ET; invite and agenda from TH3",
-          "date": "2026-12-01"
-        },
-        {
-          "text": "Draft construction schedule (Excel + PDF)",
-          "status": "done",
-          "note": "Shared 11/20; dates provisional",
-          "date": "2026-11-20"
-        },
-        {
-          "text": "Demo timing relative to permit",
-          "status": "open",
-          "note": "Not decided on the 11/23 call",
-          "date": ""
-        },
-        {
-          "text": "Steel install sequencing vs. conveyor start",
-          "status": "open",
-          "note": "Steel sequencing under discussion with TH3 and Metal Progetti; TH3 doubts the suspended grid steel can go in before the conveyor.",
-          "date": ""
-        },
-        {
-          "text": "Demo under Option A: TH3 asking the landlord to authorize",
-          "status": "open",
-          "note": "",
-          "date": ""
-        },
-        {
-          "text": "TH3 reviewing the draft construction schedule with Francisco",
-          "status": "open",
-          "note": "11/24",
-          "date": "2026-11-24"
-        },
-        {
-          "text": "Landlord approval for day and night shifts",
-          "status": "open",
-          "note": "Pending",
-          "date": ""
-        },
-        {
-          "text": "Conveyor shipping must leave by early December to hold the 1/18 start",
-          "status": "open",
-          "note": "",
-          "date": "2026-12-04"
-        }
-      ]
+     "text": "Site walk with trade partners",
+     "status": "done",
+     "note": "Walked 11/16",
+     "date": "2026-11-16"
     },
     {
-      "title": "RFIs / ACC",
-      "items": [
-        {
-          "text": "Six RFIs closed (001, 017, 022, 024, 025, 026)",
-          "status": "done",
-          "note": "Closed 11/12",
-          "date": "2026-11-12"
-        },
-        {
-          "text": "Project team added to ACC",
-          "status": "done",
-          "note": "TH3, WNA, SuitSupply",
-          "date": ""
-        },
-        {
-          "text": "RFI-010 answer",
-          "status": "open",
-          "note": "Awaiting TH3",
-          "date": ""
-        },
-        {
-          "text": "RFI-015 plumbing reroute design",
-          "status": "open",
-          "note": "Awaiting TH3",
-          "date": ""
-        },
-        {
-          "text": "Plumbing and electrical scope questions",
-          "status": "open",
-          "note": "Being prepared for TH3",
-          "date": ""
-        }
-      ]
+     "text": "Water supply data for sprinkler calcs",
+     "status": "open",
+     "note": "Landlord data sent to fire engineer 11/19; still open 12/1; date TBD",
+     "date": ""
+    },
+    {
+     "text": "Updated floor post and ceiling support drawings (TH3)",
+     "status": "open",
+     "note": "Was due week of 11/23; open as of 12/1; needed before floor scan and drilling",
+     "date": "2026-11-27"
+    },
+    {
+     "text": "Updated landlord construction requirements (TH3)",
+     "status": "open",
+     "note": "Was expected 11/23-11/24; open as of 12/1; date TBD",
+     "date": "2026-11-24"
+    },
+    {
+     "text": "Final fire sprinkler design and calcs (RAN)",
+     "status": "open",
+     "note": "Target was 11/25 best case, 12/1 worst case. TH3 reported RAN input on the 12/1 call; package to LBCo TBD",
+     "date": "2026-12-01"
+    },
+    {
+     "text": "Final ceiling-support removal drawing (Metal Progetti)",
+     "status": "open",
+     "note": "Resent by Metal Progetti 11/27; receipt to confirm",
+     "date": ""
+    },
+    {
+     "text": "Steel shop drawings releasable after TH3's structural update, target 12/14-12/15; production waits on landlord approval",
+     "status": "open",
+     "note": "",
+     "date": "2026-12-15"
+    },
+    {
+     "text": "Base permit issue date: TBD",
+     "status": "open",
+     "note": "Not yet provided",
+     "date": ""
+    },
+    {
+     "text": "City fire review once sprinkler drawings are submitted",
+     "status": "open",
+     "note": "About 2 weeks per 11/23 call; trade input 11/30: about 3-5 weeks after shop drawings; City on skeleton crew mid-Dec to New Year",
+     "date": ""
     }
-  ]
+   ]
+  },
+  {
+   "title": "Schedule",
+   "items": [
+    {
+     "text": "LBCo updated construction schedule (holiday calendar applied) and complete bid to TH3",
+     "status": "open",
+     "note": "Due Tue 12/1 midday ET",
+     "date": "2026-12-01"
+    },
+    {
+     "text": "Consolidated project feasibility to SuitSupply (TH3)",
+     "status": "open",
+     "note": "Due Wed 12/2 12:00 PM ET",
+     "date": "2026-12-02"
+    },
+    {
+     "text": "Pre-install ceiling mounting",
+     "status": "open",
+     "note": "Planned Mon 1/18, 3 to 4 days",
+     "date": "2027-01-18"
+    },
+    {
+     "text": "Second phase: conveyor installation (planned)",
+     "status": "open",
+     "note": "End TBD",
+     "date": "2027-01-25"
+    },
+    {
+     "text": "Go / hold decision on January dates",
+     "status": "open",
+     "note": "First week of December, after the fire design",
+     "date": "2026-12-04"
+    },
+    {
+     "text": "Postponement deadline",
+     "status": "open",
+     "note": "Any delay must be called by Mon 12/28 (three weeks before 1/18)",
+     "date": "2026-12-28"
+    },
+    {
+     "text": "Weekly coordination call set up",
+     "status": "done",
+     "note": "Tuesdays 10:30 AM ET through 3/31/27; first call 12/1. Next: Tue 12/8 (TH3 office closed 12/8, confirm)",
+     "date": "2026-12-01"
+    },
+    {
+     "text": "Draft construction schedule (Excel + PDF)",
+     "status": "done",
+     "note": "Shared 11/20; dates provisional",
+     "date": "2026-11-20"
+    },
+    {
+     "text": "Demo timing relative to permit",
+     "status": "open",
+     "note": "Not decided on the 11/23 call",
+     "date": ""
+    },
+    {
+     "text": "Steel install sequencing vs. conveyor start",
+     "status": "open",
+     "note": "Steel sequencing under discussion with TH3 and Metal Progetti; TH3 doubts the suspended grid steel can go in before the conveyor.",
+     "date": ""
+    },
+    {
+     "text": "Demo under Option A: TH3 asking the landlord to authorize",
+     "status": "open",
+     "note": "",
+     "date": ""
+    },
+    {
+     "text": "TH3 review of the draft construction schedule",
+     "status": "done",
+     "note": "11/25: holiday and turnaround dates flagged; LBCo updating",
+     "date": "2026-11-25"
+    },
+    {
+     "text": "Landlord approval for day and night shifts",
+     "status": "open",
+     "note": "Pending",
+     "date": ""
+    },
+    {
+     "text": "Conveyor shipping must leave by early December to hold the 1/18 start",
+     "status": "open",
+     "note": "",
+     "date": "2026-12-04"
+    },
+    {
+     "text": "Holiday closures (TH3 calendar 11/27)",
+     "status": "open",
+     "note": "Engineers and AOR closed 12/23-1/4; permit expediter closed 12/23 noon-1/4; City skeleton crew mid-Dec to New Year; TH3 closed 12/8, 12/24-12/26, 12/31-1/4",
+     "date": "2026-12-23"
+    },
+    {
+     "text": "SuitSupply targets: demo 1/4, space back to Retail/Ops end of March, store complete 4/1",
+     "status": "open",
+     "note": "Per SuitSupply 11/25",
+     "date": "2027-04-01"
+    },
+    {
+     "text": "Fire sprinkler trade site walk",
+     "status": "open",
+     "note": "Thu 12/3 8:00 AM; store access TBD",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "title": "RFIs / ACC",
+   "items": [
+    {
+     "text": "15 RFIs closed in ACC",
+     "status": "done",
+     "note": "Six closed 11/12 (001, 017, 022, 024, 025, 026); ACC read 12/1",
+     "date": "2026-11-12"
+    },
+    {
+     "text": "Project team added to ACC",
+     "status": "done",
+     "note": "TH3, WNA, SuitSupply",
+     "date": ""
+    },
+    {
+     "text": "RFI-006, RFI-010, RFI-012 answers",
+     "status": "open",
+     "note": "Awaiting TH3 (ACC 12/1)",
+     "date": ""
+    },
+    {
+     "text": "RFI-007, 008, 009, 015, 016: TH3 answered; LBCo close-out review",
+     "status": "open",
+     "note": "Ball in court LBCo (ACC 12/1)",
+     "date": ""
+    },
+    {
+     "text": "Plumbing and electrical scope questions",
+     "status": "open",
+     "note": "Being prepared for TH3; date TBD",
+     "date": ""
+    }
+   ]
+  }
+ ]
 }
